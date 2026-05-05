@@ -1,0 +1,22 @@
+*{
+    background: #fafafad4;
+}
+button {
+    background-color: #1031eb;
+    border: none;
+    color: white;
+    padding: 15px 32px;
+    font-size: 20px;
+    cursor: pointer; /* deixa o ponteiro como "mão" ao passar o mouse */
+    transition: background-color 0.3s; /* suaviza a transição da cor */
+}
+
+button:hover {
+    background-color: #60b708; /* nova cor ao passar o mouse */
+}
+
+.centro {
+    text-align: center;
+    padding-top: 250px;
+}
+    
